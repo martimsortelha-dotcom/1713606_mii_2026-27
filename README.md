@@ -43,7 +43,8 @@ Copia as restantes instruções.
 Cria o ficheiro c++
 
 ## 3. Funcionamento do Trabalho	
-![image alt]
+![image alt](https://github.com/martimsortelha-dotcom/1713606_mii_2026-27/blob/eed17ce246f602f0791f452c4e6887dbb6abb7a4/Captura%20de%20ecr%C3%A3%202026-12-17%20103947.png>)
+
 
 
 
