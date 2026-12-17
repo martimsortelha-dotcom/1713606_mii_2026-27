@@ -43,7 +43,8 @@ Copia as restantes instruções.
 Cria o ficheiro c++
 
 ## 3. Funcionamento do Trabalho	
-![image alt](
+![image alt](<img width="1591" height="1190" alt="Captura de ecrã 2026-12-17 103947" src="https://github.com/user-attachments/assets/17e22b13-9f4e-47b1-9c16-9d0097a5ca87" />)
+
 
 
 
