@@ -49,6 +49,7 @@ Fig.1 Programa em C(consola em C online)
 ![image](https://github.com/martimsortelha-dotcom/1713606_mii_2026-27/blob/e09e4c1dc4df387c9ca37e6280d69bae9e828e16/Captura%20de%20ecr%C3%A3%202026-12-17%20103947.png)
 Fig.2 Programa em C++(consola em C online)
 
+![image alt](
 
 
 
