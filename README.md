@@ -50,8 +50,7 @@ Fig.1 Programa em C(consola em C online)
 Fig.2 Programa em C++(consola em C online)
 
 ![image alt](https://github.com/martimsortelha-dotcom/1713606_mii_2026-27/blob/2bb3903a372cf0e4c9e2130104940c0e5c7805fc/Captura%20de%20ecr%C3%A3%202026-12-18%20104353.png)
-
-
+tradutor 
 
 
 
